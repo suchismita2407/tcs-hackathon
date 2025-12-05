@@ -1,0 +1,29 @@
+filestructure.txt
+sales_eva/
+├── main.py                    # Main entry point
+├── requirements.txt           # Dependencies
+├── config/
+│   ├── __init__.py
+│   ├── settings.py           # Configuration settings
+│   └── constants.py          # Constants
+├── core/
+│   ├── __init__.py
+│   ├── vector_store.py       # ChromaDB management
+│   ├── embedder.py          # TF-IDF embedding
+│   ├── rag_engine.py        # RAG search functionality
+│   └── security.py          # Security & guardrails
+├── models/
+│   ├── __init__.py
+│   ├── document.py          # Document processing
+│   └── opportunity.py       # Opportunity analysis
+├── services/
+│   ├── __init__.py
+│   ├── chat_service.py      # Chatbot service
+│   ├── analysis_service.py  # Opportunity analysis
+│   └── knowledge_service.py # Knowledge base management
+├── ui/
+│   ├── __init__.py
+│   ├── dashboard.py         # Main dashboard UI
+│   └── components.py        # UI components
+└── data/
+    └── samples/             # Sample data
